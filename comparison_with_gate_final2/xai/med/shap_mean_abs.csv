@@ -1,0 +1,12 @@
+﻿Đặc trưng,Luồng,Mean|SHAP|_MW
+load_actual,target,2458.439895293681
+humidity_Seville,aux,665.7216815621513
+temp_Seville,aux,644.9591871371357
+humidity_Valencia,aux,485.7164399271531
+temp_Valencia,aux,392.4225669799231
+temp_Madrid,aux,348.16823244726095
+temp_Bilbao,aux,318.0939456435852
+temp_Barcelona,aux,314.8696191083961
+humidity_Madrid,aux,208.62415930232464
+humidity_Bilbao,aux,200.89429088290456
+humidity_Barcelona,aux,190.96262204418306
